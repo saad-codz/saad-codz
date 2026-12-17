@@ -5,7 +5,7 @@ I’m focused on building reliable infrastructure, automating workflows, and lea
   <img src="https://img.shields.io/badge/Role-DevOps%20Engineer-0A66C2?style=for-the-badge" alt="Role: DevOps Engineer" />
   <img src="https://img.shields.io/badge/Focus-Cloud%20%26%20Automation-6C63FF?style=for-the-badge" alt="Focus: Cloud and Automation" />
   <img src="https://img.shields.io/badge/Location-Pakistan-138808?style=for-the-badge" alt="Location: Pakistan" />
-</p></div>🚀 About Me
+</p></div>🚀 About Me <br/>
 - ⚙️ Interested in DevOps, cloud infrastructure, and automation.
 - ☁️ Building my knowledge of AWS and cloud networking.
 - 🐧 Practicing Linux administration, Bash scripting, and networking fundamentals.
