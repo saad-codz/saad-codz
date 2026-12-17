@@ -1,53 +1,104 @@
-<div align="center">Hi, I'm Saad Sardar 👋
-DevOps Engineer | Cloud & Infrastructure Enthusiast
-I’m focused on building reliable infrastructure, automating workflows, and learning how to deliver applications efficiently — from development to deployment.
-<p>
-  <img src="https://img.shields.io/badge/Role-DevOps%20Engineer-0A66C2?style=for-the-badge" alt="Role: DevOps Engineer" />
-  <img src="https://img.shields.io/badge/Focus-Cloud%20%26%20Automation-6C63FF?style=for-the-badge" alt="Focus: Cloud and Automation" />
-  <img src="https://img.shields.io/badge/Location-Pakistan-138808?style=for-the-badge" alt="Location: Pakistan" />
-</p></div>🚀 About Me <br/>
-- ⚙️ Interested in DevOps, cloud infrastructure, and automation.
-- ☁️ Building my knowledge of AWS and cloud networking.
-- 🐧 Practicing Linux administration, Bash scripting, and networking fundamentals.
-- 🔧 Exploring tools and practices that make software delivery more reliable.
-- 📚 Always learning, building, and improving through hands-on projects.
-🧰 DevOps Toolkit
-These are tools and technologies I’m working with or developing skills in.
-Operating Systems & Scripting
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,bash,python,powershell" alt="Linux, Bash, Python, PowerShell icons" />
-</p>Version Control & Collaboration
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab" alt="Git, GitHub, GitLab icons" />
-</p>Cloud & Infrastructure
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,azure,terraform,ansible" alt="AWS, Azure, Terraform, Ansible icons" />
-</p>Containers & Orchestration
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes" alt="Docker and Kubernetes icons" />
-</p>CI/CD & Monitoring
-<p>
-  <img src="https://skillicons.dev/icons?i=jenkins,prometheus,grafana" alt="Jenkins, Prometheus, Grafana icons" />
-</p>Development & Editors
-<p>
-  <img src="https://skillicons.dev/icons?i=vscode,py" alt="Visual Studio Code and Python icons" />
-</p>📖 Currently Learning
-- AWS fundamentals, VPCs, routing, and cloud security
-- Linux system administration and Bash scripting
-- Docker and container fundamentals
-- CI/CD concepts and pipeline automation
-- Infrastructure as Code with Terraform
-- Monitoring, logging, and troubleshooting
-🧪 Hands-on Practice
-I use practical labs and projects to strengthen my understanding of:
-- Network design, IP addressing, subnetting, and routing
-- Static routing and failover concepts
-- Linux commands and shell scripting
-- Git workflows and version control
-- Cloud networking and infrastructure fundamentals
-🎯 What I'm Working Toward
-My goal is to become a skilled DevOps professional who can design, automate, deploy, monitor, and troubleshoot modern infrastructure.
-<div align="center">Let's Connect
+# Hi 👋, I'm Saad Sardar
 
-Building skills one commit at a time. 🚀
-</div>
+### 🚀 DevOps Engineer | Cloud & Infrastructure Enthusiast
+
+I'm passionate about DevOps Engineering, cloud computing, automation, and building reliable infrastructure.
+
+Currently, I'm focusing on developing my DevOps skills, understanding cloud networking, automating workflows, and learning how to deploy, manage, and monitor modern infrastructure.
+
+- 🔭 Working towards becoming a skilled **DevOps Engineer**
+- ☁️ Exploring **AWS and Cloud Infrastructure**
+- 🐧 Learning **Linux Administration and Bash Scripting**
+- ⚙️ Interested in **CI/CD, Automation, and Infrastructure as Code**
+- 🐳 Exploring **Docker and Kubernetes**
+- 🌐 Learning **Networking, Routing, and Cloud Security**
+- 📫 Reach me at: **Saadsardar183@gmail.com**
+
+---
+
+### 🐧 Operating Systems & Scripting
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,bash,python,powershell" />
+</p>
+
+### 🔧 Version Control & CI/CD
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,jenkins,gitlab" />
+</p>
+
+### 🐳 Containerization & Orchestration
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes" />
+</p>
+
+### ☁️ Cloud & Infrastructure
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=aws,azure,terraform,ansible" />
+</p>
+
+### 📊 Monitoring & Web Servers
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=prometheus,grafana,nginx" />
+</p>
+
+---
+
+### 📚 Currently Learning
+
+- Linux Administration
+- Bash Scripting and Automation
+- Computer Networking
+- Git and GitHub
+- GitHub Actions and CI/CD Pipelines
+- Docker and Containerization
+- Kubernetes and Container Orchestration
+- AWS Cloud Computing
+- VPC, Subnets, Route Tables and Security Groups
+- Infrastructure as Code (Terraform)
+- Configuration Management (Ansible)
+- Monitoring and Logging
+- Cloud Security and Networking
+
+---
+
+### 🛠️ Hands-on Practice
+
+- Network configuration and troubleshooting
+- Linux commands and shell scripting
+- Git version control workflows
+- Cloud networking and AWS fundamentals
+- Static Routing and Network Failover
+- Infrastructure automation
+
+---
+
+### 🤝 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/saad-sardar-1676b4343" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+</p>
+
+---
+
+### 📊 GitHub Statistics
+
+<p align="left">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=saadsardarak&show_icons=true&theme=tokyonight&include_all_commits=true" alt="GitHub Stats" />
+
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saadsardarak&layout=compact&theme=tokyonight" alt="Top Languages" />
+</p>
+
+<p align="left">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=saadsardarak&theme=tokyonight" alt="GitHub Streak" />
+</p>
+
+---
+
+⭐ *Learning, building, automating, and improving every day.* 🚀
